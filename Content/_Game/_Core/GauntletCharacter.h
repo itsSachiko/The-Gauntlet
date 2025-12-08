@@ -27,9 +27,9 @@ public:
 
     //actions
     virtual void SetupPlayerInputComponent(class UInputComponent* PlayerInputComponent) override;
-
+    //input calling
     UFUNCTION(BlueprintCallable, Category = "Interaction")
-    void PerformInteraction(); //input calling
+    void PerformInteraction();
 
     UFUNCTION(BlueprintCallable, Category = "Attributes")
     void TakeDamage(float DamageAmount);
